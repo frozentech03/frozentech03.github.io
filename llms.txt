@@ -2,7 +2,7 @@
 
 Personal site of Lester Santiago Soriano (frozentech03.github.io).
 
-Lester Santiago Soriano is a Staff Software Engineer based in Singapore. He has nearly 20 years of experience building backend systems for payments, fintech, and digital commerce.
+Lester Santiago Soriano is a Staff Software Engineer based in Singapore. He has 21 years of experience building backend systems for payments, fintech, and digital commerce.
 
 ## Facts
 - Location: Singapore
@@ -13,10 +13,27 @@ Lester Santiago Soriano is a Staff Software Engineer based in Singapore. He has 
 - Spoken languages: English, Filipino
 - Currently studying: Model Context Protocol (MCP) and large language models (LLMs)
 
+## Selected projects
+Details: https://frozentech03.github.io/resume.html#projects
+- NTUC Enterprise: PineLabs eVoucher platform integration (Go, GCP, gRPC, Protobuf)
+- NTUC Enterprise: Loyalty Management System migration and integration
+- NTUC Enterprise: Digital voucher platform and B2C/B2B marketplaces
+- NTUC Enterprise: SAP financial synchronisation and reconciliation
+- NTUC Enterprise: Backend performance optimisation with Go and Redis
+- NTUC Enterprise: Maybank and Adyen payment gateway integration; BIN lookup service
+- Red Dot Payment: Serverless payment processing platform (Go, AWS Lambda, API Gateway)
+- Red Dot Payment: PayNow payment provider integration (sole engineer)
+- Red Dot Payment: Merchant payment gateway and payment integrations
+- MatchMove: Cross-border remittance platform and monolith-to-Go-microservices migration
+- MatchMove: Multi-pocket, multi-currency digital wallet
+- MatchMove: Fraud detection and risk analysis platform (Go, AWS CloudSearch)
+- Security Bank: DigiBanker corporate online banking (2FA, billing, SSS payments)
+
 ## Site
 - Home: https://frozentech03.github.io/
 - About: https://frozentech03.github.io/about.html
 - Resume: https://frozentech03.github.io/resume.html
 - Contact: https://frozentech03.github.io/contact.html
 - LinkedIn: https://www.linkedin.com/in/lester-santiago-soriano
+- GitHub: https://github.com/frozentech03
 - Email: lestersoriano@yahoo.com
